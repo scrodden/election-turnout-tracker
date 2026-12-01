@@ -1,0 +1,10 @@
+{
+  "state": "ks",
+  "frozen_at": "2026-12-01T00:05:55Z",
+  "certified_after": "2026-12-01",
+  "reason": "certified+stable",
+  "cast": 515292,
+  "generated_at": "2026-11-06T22:09:29Z",
+  "archive": "final_2026_general.json",
+  "no_data": false
+}

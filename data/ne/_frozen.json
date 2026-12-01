@@ -1,0 +1,10 @@
+{
+  "state": "ne",
+  "frozen_at": "2026-12-01T00:05:55Z",
+  "certified_after": "2026-12-01",
+  "reason": "certified+stable",
+  "cast": 261816,
+  "generated_at": "2026-11-03T19:26:24Z",
+  "archive": "final_2026_general.json",
+  "no_data": false
+}

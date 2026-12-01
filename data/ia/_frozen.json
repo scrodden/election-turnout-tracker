@@ -1,0 +1,10 @@
+{
+  "state": "ia",
+  "frozen_at": "2026-12-01T00:05:55Z",
+  "certified_after": "2026-12-01",
+  "reason": "certified+stable",
+  "cast": 504743,
+  "generated_at": "2026-11-06T02:37:15Z",
+  "archive": "final_2026_general.json",
+  "no_data": false
+}
