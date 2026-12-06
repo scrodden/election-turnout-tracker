@@ -1,0 +1,10 @@
+{
+  "state": "wa",
+  "frozen_at": "2026-12-06T20:29:02Z",
+  "certified_after": "2026-12-03",
+  "reason": "certified+stable",
+  "cast": 3281910,
+  "generated_at": "2026-12-02T20:22:57Z",
+  "archive": "final_2026_general.json",
+  "no_data": false
+}
