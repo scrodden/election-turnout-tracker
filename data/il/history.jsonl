@@ -127,3 +127,4 @@
 {"generated_at":"2026-12-04T17:25:55Z","cast":2218799,"data_hash":"8e2b5ed3561622682fcfe4f4ddfacf03238bbbf47e2e15119574abf893c59c01","statewide":{"mail_voted":[0,0,0,0,1012296],"early_voted":[0,0,0,0,1206503],"mail_provided":[0,0,0,0,331905],"cast":[0,0,0,0,2218799]}}
 {"generated_at":"2026-12-05T10:35:15Z","statewide":{"cast":[0,0,0,0,1833368],"mail_voted":[0,0,0,0,710896],"mail_provided":[0,0,0,0,483589],"early_voted":[0,0,0,0,1122472]}}
 {"generated_at":"2026-12-05T10:44:16Z","cast":2218799,"data_hash":"8e2b5ed3561622682fcfe4f4ddfacf03238bbbf47e2e15119574abf893c59c01","statewide":{"mail_voted":[0,0,0,0,1012296],"early_voted":[0,0,0,0,1206503],"mail_provided":[0,0,0,0,331905],"cast":[0,0,0,0,2218799]}}
+{"generated_at":"2026-12-06T19:31:35Z","statewide":{"cast":[0,0,0,0,1833368],"mail_voted":[0,0,0,0,710896],"mail_provided":[0,0,0,0,483589],"early_voted":[0,0,0,0,1122472]}}
