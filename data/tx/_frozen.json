@@ -1,0 +1,10 @@
+{
+  "state": "tx",
+  "frozen_at": "2026-12-15T00:07:06Z",
+  "certified_after": "2026-12-08",
+  "reason": "hard_stop",
+  "cast": 8129145,
+  "generated_at": "2026-12-15T00:04:47Z",
+  "archive": "final_2026_general.json",
+  "no_data": false
+}

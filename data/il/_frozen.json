@@ -1,0 +1,10 @@
+{
+  "state": "il",
+  "frozen_at": "2026-12-15T00:07:06Z",
+  "certified_after": "2026-11-25",
+  "reason": "hard_stop",
+  "cast": 2227124,
+  "generated_at": "2026-12-14T18:31:07Z",
+  "archive": "final_2026_general.json",
+  "no_data": false
+}

@@ -1,0 +1,10 @@
+{
+  "state": "nh",
+  "frozen_at": "2026-12-15T00:07:06Z",
+  "certified_after": "2026-11-25",
+  "reason": "hard_stop",
+  "cast": 0,
+  "generated_at": "2026-09-17T12:58:02Z",
+  "archive": "final_2026_general.json",
+  "no_data": false
+}

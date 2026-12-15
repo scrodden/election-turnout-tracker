@@ -1,0 +1,10 @@
+{
+  "state": "ga",
+  "frozen_at": "2026-12-15T00:07:06Z",
+  "certified_after": "2026-11-20",
+  "reason": "hard_stop",
+  "cast": 4218097,
+  "generated_at": "2026-12-14T22:29:32Z",
+  "archive": "final_2026_general.json",
+  "no_data": false
+}

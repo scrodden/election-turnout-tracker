@@ -1,0 +1,10 @@
+{
+  "state": "mi",
+  "frozen_at": "2026-12-15T00:07:06Z",
+  "certified_after": "2026-11-24",
+  "reason": "hard_stop",
+  "cast": 4834892,
+  "generated_at": "2026-12-14T12:56:03Z",
+  "archive": "final_2026_general.json",
+  "no_data": false
+}
